@@ -159,7 +159,20 @@ export default function App() {
   return (
     <div style={{ padding: "1.5rem", fontFamily: "var(--font-sans)", color: "var(--color-text-primary)" }}>
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "1.5rem" }}>
-        <h2 style={{ margin: 0, fontSize: "18px", fontWeight: 500 }}>Client Onboarding</h2>
+        <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
+          <svg width="32" height="32" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="50" r="50" fill="#E02020"/>
+            <g transform="translate(28, 18)">
+              <path d="M6 4 L38 4 L34 52 L10 52 Z" fill="white" opacity="0.15"/>
+              <path d="M8 8 L36 8 L32 48 L12 48 Z" fill="none" stroke="white" strokeWidth="3.5" strokeLinejoin="round"/>
+              <path d="M5 14 L39 14" stroke="white" strokeWidth="3.5" strokeLinecap="round"/>
+            </g>
+          </svg>
+          <div>
+            <span style={{ fontSize: "18px", fontWeight: 700, color: "#E02020", letterSpacing: "-0.3px" }}>red cup</span>
+            <span style={{ fontSize: "18px", fontWeight: 700, color: "var(--color-text-primary)", letterSpacing: "-0.3px" }}> IT</span>
+          </div>
+        </div>
         <button onClick={() => setShowNew(true)} style={{ fontSize: "14px", padding: "6px 16px", borderRadius: "8px", border: "0.5px solid var(--color-border-secondary)", background: "transparent", cursor: "pointer", color: "var(--color-text-primary)" }}>+ New client</button>
       </div>
 
